@@ -1,0 +1,48 @@
+
+.text-center1{
+    text-align: center;
+    background-image: url('./img/wp5393079.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.d-block{
+    border-radius: 50%;
+}
+
+.chill{
+    border-radius: 10%;
+}
+
+h1, p{
+  font-family: "Playwrite NZ Basic Guides", cursive;
+  font-weight: 400;
+  font-style: normal;
+  color:;
+}
+
+h2, h3{
+  font-family: "Libre Baskerville", serif;
+  font-weight: 200;
+  font-style: normal;
+}
+
+.btn, li{
+    font-family: "Playwrite NZ Basic Guides", cursive;
+  font-weight: 400;
+  font-style: normal;
+  color: black;
+}
+
+.p{
+    background-color: #DCE6F2;
+}
+
+.p1{
+    background-color: #3572EF;
+}
+
+.lead1, .card-text, .ski{
+    text-align: justify;
+    color: black;
+}
